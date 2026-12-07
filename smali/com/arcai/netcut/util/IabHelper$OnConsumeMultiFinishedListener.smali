@@ -1,0 +1,29 @@
+.class public interface abstract Lcom/arcai/netcut/util/IabHelper$OnConsumeMultiFinishedListener;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/arcai/netcut/util/IabHelper;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnConsumeMultiFinishedListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onConsumeMultiFinished(Ljava/util/List;Ljava/util/List;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/arcai/netcut/util/Purchase;",
+            ">;",
+            "Ljava/util/List<",
+            "Lcom/arcai/netcut/util/IabResult;",
+            ">;)V"
+        }
+    .end annotation
+.end method

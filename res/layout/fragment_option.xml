@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/fragement_options" android:layout_width="fill_parent" android:layout_height="fill_parent" android:background="@color/md_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="18.0dip" android:paddingTop="16.0dip" android:paddingRight="18.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/option" android:scaleType="fitCenter" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/md_on_surface" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/md_options" android:layout_weight="1.0" />
+    </LinearLayout>
+    <com.arcai.netcut.JExpandListView.JListViewBase android:id="@id/list_options" android:paddingLeft="8.0dip" android:paddingTop="6.0dip" android:paddingRight="8.0dip" android:paddingBottom="12.0dip" android:clipToPadding="false" android:animationCache="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:scrollingCache="false" android:divider="@android:color/transparent" android:dividerHeight="8.0dip" android:fastScrollEnabled="false" android:smoothScrollbar="true" />
+</LinearLayout>

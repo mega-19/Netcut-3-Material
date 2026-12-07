@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="14.0dip" android:paddingTop="12.0dip" android:paddingRight="10.0dip" android:paddingBottom="12.0dip" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:background="@drawable/md_card"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0sp" android:textColor="@color/md_on_surface" android:layout_gravity="center_vertical" android:id="@id/id_url" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:text="" />
+    <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/nav_chevron" android:scaleType="fitCenter" android:contentDescription="@string/md_open" />
+</LinearLayout>

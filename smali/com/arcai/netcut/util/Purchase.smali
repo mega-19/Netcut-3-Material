@@ -1,0 +1,323 @@
+.class public Lcom/arcai/netcut/util/Purchase;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field mDeveloperPayload:Ljava/lang/String;
+
+.field mIsAutoRenewing:Z
+
+.field mItemType:Ljava/lang/String;
+
+.field mOrderId:Ljava/lang/String;
+
+.field mOriginalJson:Ljava/lang/String;
+
+.field mPackageName:Ljava/lang/String;
+
+.field mPurchaseState:I
+
+.field mPurchaseTime:J
+
+.field mSignature:Ljava/lang/String;
+
+.field mSku:Ljava/lang/String;
+
+.field mToken:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/json/JSONException;
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/arcai/netcut/util/Purchase;->mItemType:Ljava/lang/String;
+
+    const/4 v2, 0x1
+
+    iput-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mOriginalJson:Ljava/lang/String;
+
+    new-instance p1, Lorg/json/JSONObject;
+
+    iget-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mOriginalJson:Ljava/lang/String;
+
+    const/4 v2, 0x2
+
+    invoke-direct {p1, p2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    const-string p2, "orderId"
+
+    const/4 v2, 0x7
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    const/4 v2, 0x3
+
+    iput-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mOrderId:Ljava/lang/String;
+
+    const-string p2, "packageName"
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mPackageName:Ljava/lang/String;
+
+    const-string p2, "productId"
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mSku:Ljava/lang/String;
+
+    const/4 v2, 0x5
+
+    const-string p2, "purchaseTime"
+
+    const/4 v2, 0x6
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    const/4 v2, 0x3
+
+    iput-wide v0, p0, Lcom/arcai/netcut/util/Purchase;->mPurchaseTime:J
+
+    const/4 v2, 0x2
+
+    const-string p2, "purchaseState"
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
+
+    move-result p2
+
+    const/4 v2, 0x0
+
+    iput p2, p0, Lcom/arcai/netcut/util/Purchase;->mPurchaseState:I
+
+    const/4 v2, 0x2
+
+    const-string p2, "developerPayload"
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    const/4 v2, 0x5
+
+    iput-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mDeveloperPayload:Ljava/lang/String;
+
+    const/4 v2, 0x2
+
+    const-string p2, "token"
+
+    const-string v0, "purchaseToken"
+
+    const/4 v2, 0x4
+
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p1, p2, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    const/4 v2, 0x5
+
+    iput-object p2, p0, Lcom/arcai/netcut/util/Purchase;->mToken:Ljava/lang/String;
+
+    const/4 v2, 0x1
+
+    const-string p2, "autoRenewing"
+
+    invoke-virtual {p1, p2}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Lcom/arcai/netcut/util/Purchase;->mIsAutoRenewing:Z
+
+    const/4 v2, 0x1
+
+    iput-object p3, p0, Lcom/arcai/netcut/util/Purchase;->mSignature:Ljava/lang/String;
+
+    return-void
+
+    const/4 v2, 0x6
+.end method
+
+
+# virtual methods
+.method public getDeveloperPayload()Ljava/lang/String;
+    .locals 2
+
+    const-string v1, "  ~@~@~@~@~@~@~@~@~@~@~   Smob - Mod protection tool v2.5 by Kirlif\'   ~@~@~@~@~@~@~@~@~@~@~  "
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mDeveloperPayload:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v0, 0x1
+.end method
+
+.method public getItemType()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mItemType:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v0, 0x6
+.end method
+
+.method public getOrderId()Ljava/lang/String;
+    .locals 2
+
+    const/4 v1, 0x5
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mOrderId:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v1, 0x7
+.end method
+
+.method public getOriginalJson()Ljava/lang/String;
+    .locals 2
+
+    const/4 v1, 0x4
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mOriginalJson:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v0, 0x1
+.end method
+
+.method public getPackageName()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mPackageName:Ljava/lang/String;
+
+    const/4 v1, 0x4
+
+    return-object v0
+
+    const/4 v0, 0x6
+.end method
+
+.method public getPurchaseState()I
+    .locals 2
+
+    iget v0, p0, Lcom/arcai/netcut/util/Purchase;->mPurchaseState:I
+
+    return v0
+
+    const/4 v1, 0x0
+.end method
+
+.method public getPurchaseTime()J
+    .locals 3
+
+    iget-wide v0, p0, Lcom/arcai/netcut/util/Purchase;->mPurchaseTime:J
+
+    return-wide v0
+
+    const/4 v2, 0x0
+.end method
+
+.method public getSignature()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mSignature:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v1, 0x0
+.end method
+
+.method public getSku()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mSku:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v1, 0x3
+.end method
+
+.method public getToken()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, Lcom/arcai/netcut/util/Purchase;->mToken:Ljava/lang/String;
+
+    return-object v0
+
+    const/4 v0, 0x2
+.end method
+
+.method public isAutoRenewing()Z
+    .locals 2
+
+    iget-boolean v0, p0, Lcom/arcai/netcut/util/Purchase;->mIsAutoRenewing:Z
+
+    const/4 v1, 0x3
+
+    return v0
+
+    const/4 v1, 0x7
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "PurchaseInfo(type:"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/arcai/netcut/util/Purchase;->mItemType:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 v2, 0x1
+
+    const-string v1, "):"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/arcai/netcut/util/Purchase;->mOriginalJson:Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x6
+
+    return-object v0
+
+    const/4 v0, 0x3
+.end method

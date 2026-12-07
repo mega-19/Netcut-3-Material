@@ -1,0 +1,18 @@
+.class public interface abstract Lio/realm/internal/RealmObjectProxy;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lio/realm/RealmModel;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lio/realm/internal/RealmObjectProxy$CacheData;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract realmGet$proxyState()Lio/realm/ProxyState;
+.end method

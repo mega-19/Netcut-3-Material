@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/fragement_reports" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:background="@color/md_background"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/networkinfo" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:background="@drawable/md_card">
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+            <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/online" android:scaleType="fitCenter" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/md_on_surface" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/md_network_overview" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="10.0">
+            <TextView android:textSize="11.0sp" android:textColor="@color/md_on_surface_variant" android:textStyle="bold" android:layout_gravity="left" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/Gateway_view_title" android:layout_weight="3.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/md_on_surface" android:textStyle="bold" android:id="@id/gatewayInfo" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="xxx" android:layout_weight="7.0" />
+        </LinearLayout>
+        <View android:background="@color/md_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="10.0">
+            <TextView android:textSize="11.0sp" android:textColor="@color/md_on_surface_variant" android:textStyle="bold" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/Top_Brand_title" android:autoText="false" android:layout_weight="3.0" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="7.0">
+                <TextView android:textSize="14.0sp" android:textColor="@color/md_on_surface" android:textStyle="bold" android:id="@id/brand" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/brandchart" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:layout_marginTop="12.0dip" android:padding="14.0dip" android:background="@drawable/md_card">
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+            <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/chart" android:scaleType="fitCenter" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/md_on_surface" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/md_devices_by_brand" android:layout_weight="1.0" />
+        </LinearLayout>
+        <com.github.mikephil.charting.charts.PieChart android:id="@id/chart1" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>
